@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - 暮らしを整える占星術</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <a href="index.html" class="logo-link">
+                    <img src="./logo.png" alt="暮らしを整える占星術 ロゴ" class="logo-img">
+                    <h1>暮らしを整える占星術</h1>
+                </a>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                    <li><a href="service.html">Service</a></li>
+                    <li><a href="blog.html" class="active">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li class="nav-socials">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-top-padding" style="min-height: calc(100vh - 200px);">
+        <section class="section section-light">
+            <div class="container fade-in">
+                <h2>Blog</h2>
+                <p style="margin-bottom: 2rem; color: var(--text-muted);">星と暮らしにまつわるコラム</p>
+                
+                <div class="tabs">
+                    <button class="tab-btn active" data-target="new-posts">新着記事</button>
+                    <button class="tab-btn" data-target="popular-posts">人気記事</button>
+                </div>
+
+                <div id="new-posts" class="tab-content active">
+                    <div class="blog-grid">
+                        <article class="blog-card">
+                            <img class="blog-img" src="./blog.png" alt="今月の新月">
+                            <div class="blog-info">
+                                <span class="date">2026.03.20</span>
+                                <h3>今月の新月：暮らしをリセットするタイミング</h3>
+                            </div>
+                        </article>
+                        <article class="blog-card">
+                            <img class="blog-img" src="./blog.png" alt="春分の日と断捨離">
+                            <div class="blog-info">
+                                <span class="date">2026.03.01</span>
+                                <h3>春分の日：エネルギーの切り替えと断捨離</h3>
+                            </div>
+                        </article>
+                        <article class="blog-card">
+                            <img class="blog-img" src="./blog.png" alt="水星逆行の過ごし方">
+                            <div class="blog-info">
+                                <span class="date">2026.02.25</span>
+                                <h3>水星逆行中の「おうち時間」の過ごし方</h3>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div id="popular-posts" class="tab-content">
+                    <div class="blog-grid">
+                        <article class="blog-card">
+                            <img class="blog-img" src="./blog.png" alt="金星とインテリア">
+                            <div class="blog-info">
+                                <span class="date">2026.02.15</span>
+                                <h3>【殿堂入り】金星を活かしたインテリアの選び方</h3>
+                            </div>
+                        </article>
+                        <article class="blog-card">
+                            <img class="blog-img" src="./blog.png" alt="月の満ち欠けと睡眠">
+                            <div class="blog-info">
+                                <span class="date">2025.10.10</span>
+                                <h3>【殿堂入り】月の満ち欠けと睡眠の関係</h3>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" aria-label="Line"><i class="fa-brands fa-line"></i></a>
+            </div>
+            <ul class="footer-nav" style="list-style: none; display: flex; justify-content: center; gap: 2rem; margin-bottom: 2rem; font-size: 0.95rem;">
+                <li><a href="index.html" style="color: white; text-decoration: none;">Home</a></li>
+                <li><a href="profile.html" style="color: white; text-decoration: none;">Profile</a></li>
+                <li><a href="service.html" style="color: white; text-decoration: none;">Service</a></li>
+                <li><a href="blog.html" style="color: white; text-decoration: none;">Blog</a></li>
+                <li><a href="contact.html" style="color: white; text-decoration: none;">Contact</a></li>
+            </ul>
+            <p>&copy; 2026 暮らしを整える占星術. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
